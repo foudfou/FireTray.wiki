@@ -1,8 +1,9 @@
 Provide the following informations:
 
+* FireTray version
+* Mozilla application + version
 * Linux distro version
 * GTK+ version
-* FireTray version
 * Do you notice any errors in the javascript console (CTRL-Shift-J)
 
 You can also build with debug on:
