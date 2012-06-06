@@ -3,6 +3,8 @@ Please provide the following informations:
 * FireTray version
 * Mozilla application + version
 * Linux distro version
+* Desktop environment (if any)
+* Window manager
 * GTK+ version
 * Do you notice any errors in the javascript console (CTRL-Shift-J)
 
