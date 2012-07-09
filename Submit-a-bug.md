@@ -8,6 +8,7 @@ Please provide the following informations:
 * GTK+ version
 * Do you notice any errors in the javascript console (CTRL-Shift-J)
 
+**Additionally**, you can really help **_a lot_** by providing a VirtuakBox virtual machine with an environment identical to yours, that illustrates the problem you encounter.
 
 If further info is needed, we might need a debug version, that can be built with:
 `cd src; DEBUG=ON make all`. I can provide one on demand.
