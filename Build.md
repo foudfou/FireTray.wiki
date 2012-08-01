@@ -3,7 +3,7 @@ To build the addon from the source, you need to:
 * open a terminal
 * `git clone git://github.com/foudfou/FireTray.git`
 * `cd FireTray/src`
-* `make all`, or `DEBUG=on make all`
+* `make build`, or `DEBUG=on make build` (`make all` in old versions)
 
 Then you get a .xpi file in `../build`. You can now install this .xpi file in your Mozilla application: Tools > Addons > Install Addon from file.
 
