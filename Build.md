@@ -8,6 +8,10 @@ To build the addon from the source, you need to:
 Then you get a .xpi file in `../build`. You can now install this .xpi file in your Mozilla application: Tools > Addons > Install Addon from file.
 
 Debug messages will be shown in the JS-Console and in your terminal if you launched your Mozilla application from there.
+You may want to change the log level:
+
+    sed -i~ -e 's/Warn/All/' \
+      ~/.thunderbird/YOUR_PROFILE/extensions/\{9533f794-00b4-4354-aa15-c2bbda6989f8\}/modules/logging.jsm`
 
 To re-build the addon, simply go back to `FireTray/src`, and `make clean; make all`.
 
