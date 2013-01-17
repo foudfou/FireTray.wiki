@@ -11,4 +11,5 @@ Please provide the following informations:
 **Additionally**, you can really help **_a lot_** by providing a VirtuakBox virtual machine with an environment identical to yours, that illustrates the problem you encounter.
 
 If further info is needed, we might need [a debug version](https://github.com/foudfou/FireTray/wiki/Build). I can provide one on demand.
-With the debug version, set `extensions.logging.enabled` to true in `about:config`, and launch your Mozilla application from an xterm (or check in the JS console). See if any ERRORs show up.
+
+With the debug version, enable logging with `vi ~/.thunderbird/YOUR_PROFILE/extensions/\{9533f794-00b4-4354-aa15-c2bbda6989f8\}/modules/logging.jsm`, set `FIRETRAY_LOG_LEVEL = "All"`, and launch your Mozilla application from an xterm (or check in the JS console). See if any ERRORs show up.
