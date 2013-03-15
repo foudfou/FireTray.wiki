@@ -8,7 +8,7 @@ Please provide the following informations:
 * GTK+ version
 * Do you notice any errors in the javascript console (CTRL-Shift-J)
 
-**Additionally**, you can really help **_a lot_** by providing a VirtuakBox virtual machine with an environment identical to yours, that illustrates the problem you encounter.
+**Additionally**, you can really help **_a lot_** by providing a VirtualBox virtual machine with an environment identical to yours, that illustrates the problem you encounter.
 
 If further info is needed, we might need [a debug version](https://github.com/foudfou/FireTray/wiki/Build). I can provide one on demand.
 
