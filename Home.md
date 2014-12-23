@@ -5,3 +5,5 @@ Welcome to the FireTray wiki!
 [Build](wiki/Build)
 
 [Trigger script example](wiki/TriggerScript)
+
+[AppIndicator/StatusNotifierItem](wiki/AppInd)
