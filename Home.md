@@ -6,4 +6,4 @@ Welcome to the FireTray wiki!
 
 [Trigger script example](wiki/TriggerScript)
 
-[AppIndicator/StatusNotifierItem](wiki/AppInd)
+[AppIndicator/StatusNotifierItem](wiki/AppIndicator-StatusNotifierItem)
